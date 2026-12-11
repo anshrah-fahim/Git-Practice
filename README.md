@@ -9,3 +9,6 @@ This is my first Git and GitHub project.
 
 ## Purpose
 Learning Git commands and GitHub.
+
+## Repository
+Git-Practice
