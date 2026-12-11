@@ -1,0 +1,11 @@
+# My Git Practice Project
+
+This is my first Git and GitHub project.
+
+## Technologies Used
+- HTML
+- Git
+- GitHub
+
+## Purpose
+Learning Git commands and GitHub.
