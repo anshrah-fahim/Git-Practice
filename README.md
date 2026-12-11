@@ -12,3 +12,4 @@ Learning Git commands and GitHub.
 
 ## Repository
 Git-Practice
+This project is updated to practice Git Pull command.
